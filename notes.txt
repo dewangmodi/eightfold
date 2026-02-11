@@ -1,0 +1,38 @@
+three vehcile types
+- car, motorcycle, bus
+
+
+Display current parking status and availability ? 
+
+
+ParkingFloor 
+
+- map <spotType , set <parking spot>> 
+contains free spots
+
+
+
+
+
+ParkingLot 
+
+- map <spotType, set floor id> 
+contains for every spot, floors which have a free spot of it's size
+
+
+
+
+getCurrentStatus 
+-----
+for every floor, tell count of types of spots that are free
+e.g. 
+Floor 0 
+S : 1, M : 2, L :3
+
+
+
+
+
+
+
+
